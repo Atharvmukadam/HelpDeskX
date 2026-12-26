@@ -399,3 +399,15 @@ The database stores ticket records persistently, allowing them to remain availab
 ---
 
 *Developed as a hands-on backend engineering project demonstrating REST API development, authentication, database persistence, API integration and Model Context Protocol.*
+
+## Screenshots
+
+### API Documentation
+![API Documentation](screenshots/api-documentation.png)
+
+### Ticket Creation & Management
+![Ticket Creation and Management](screenshots/ticket-management.png)
+
+### Automated Test Results
+![Automated Test Results](screenshots/test-results.png)
+
